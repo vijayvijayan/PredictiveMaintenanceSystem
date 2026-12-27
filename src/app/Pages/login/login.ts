@@ -43,7 +43,7 @@ loading=signal<boolean>(false);
     // These values are visible in the Angular browser bundle.
     const demoCredentials = {
       userName: 'vijayvijayan98@gmail.com',
-      password: 'V1jay#12'
+      password: '<new demo-only password>'
     };
 
     this.loginForm.patchValue(demoCredentials);
